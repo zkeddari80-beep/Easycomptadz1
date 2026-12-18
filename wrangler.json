@@ -1,4 +1,5 @@
 {
+  "assets": {"directory":"./public"},
   "name": "easycompta",
   "main": "worker _1_.js",
   "compatibility_date": "2025-09-01",
