@@ -1,1 +1,22 @@
-{"name": "easycompta", "main": "worker (1).js", "compatibility_date": "2025-09-01", "workers_dev": true, "durable_objects": {"bindings": [{"name": "SCHOOL", "class_name": "School"}]}, "migrations": [{"tag": "v1", "new_sqlite_classes": ["School"]}]}
+{
+  "name": "easycompta",
+  "main": "worker _1_.js",
+  "compatibility_date": "2025-09-01",
+  "workers_dev": true,
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "SCHOOL",
+        "class_name": "School"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": [
+        "School"
+      ]
+    }
+  ]
+}
